@@ -14,8 +14,10 @@ Miembro del equipo  | Implicación |
 [Vicente Vázquez, Eugenio] |  |
 [Viera Vázquez, Jesús] |   |
 
-### Diario del grupo
+### Enlaces de interés
 
+* Repositorio: https://github.com/eugvicvaz/decide
+* Diario del equipo: https://github.com/eugvicvaz/decide/wiki/diario
 
 
 [Viera Vázquez, Jesús]:https://github.com/jesvievaz
