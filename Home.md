@@ -85,3 +85,13 @@ En caso de que alguno de los miembros que forman el equipo de desarrollo desee r
 | Fecha de resolución | Fecha en la que se realiza el cambio |
 | Tiempo empleado | Tiempo que se ha tardado en realizar el cambio |
 | Solución implementada | Breve descripción de la solución dada |
+
+# Gestión de definición de integración continua
+
+Dentro de este apartado vamos a hablar de las diferentes herramientas que hemos usado para la integración continua.
+
+Github
+
+En la plataforma de Github es donde se gestiona todo el código fuente del proyecto. 
+
+Hemos creado, además de la rama master, una rama develop para subir a esa rama los incrementos que se vayan haciendo y luego subirlos a la rama master. Además de que se ha usado para la creación y asignación de tareas. Todo esto se describe con más profundidad en el documento de gestión de código fuente.
