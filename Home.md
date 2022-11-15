@@ -90,7 +90,7 @@ En caso de que alguno de los miembros que forman el equipo de desarrollo desee r
 
 Dentro de este apartado vamos a hablar de las diferentes herramientas que hemos usado para la integración continua.
 
-Github
+**Github**
 
 En la plataforma de Github es donde se gestiona todo el código fuente del proyecto. 
 
