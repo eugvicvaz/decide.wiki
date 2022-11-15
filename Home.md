@@ -18,4 +18,4 @@ Miembro del equipo  | Implicación |
 [Vicente Vázquez, Eugenio]:https://github.com/eugvicvaz
 [Quindós De la Rivas, Pablo]:https://github.com/pabquide
 [Muñiz Valverde, Isaac]:https://github.com/isamunval
-[Alcón Granado, Álvaro]:https://github.com/alvalcgra
+[Alcón Granado, Álvaro]:https://github.com/AlvaroAg1995
