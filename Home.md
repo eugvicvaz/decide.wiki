@@ -4,7 +4,7 @@
 * Curso escolar: 2022/2023
 * Asignatura: Evolución y gestión de la configuración
 
-## Miembros del grupo
+### Miembros del grupo
 
 Miembro del equipo  | Implicación |
 ------------- | ------------- |
@@ -13,6 +13,10 @@ Miembro del equipo  | Implicación |
 [Quindós De la Rivas, Pablo] |  |
 [Vicente Vázquez, Eugenio] |  |
 [Viera Vázquez, Jesús] |   |
+
+### Diario del grupo
+
+
 
 [Viera Vázquez, Jesús]:https://github.com/jesvievaz
 [Vicente Vázquez, Eugenio]:https://github.com/eugvicvaz
