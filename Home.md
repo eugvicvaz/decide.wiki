@@ -18,6 +18,7 @@ Miembro del equipo  | Implicación |
 
 * [Repositorio] https://github.com/eugvicvaz/decide
 * [Diario del equipo] https://github.com/eugvicvaz/decide/wiki/diario-del-grupo
+
 [Repositorio]:https://github.com/eugvicvaz/decide
 [Diario del equipo]:https://github.com/eugvicvaz/decide/wiki/diario-del-grupo
 
