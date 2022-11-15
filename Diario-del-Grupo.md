@@ -7,9 +7,9 @@ En este documentos se redactan las acciones y acuerdos realizadas por el grupo.
 * Asignatura: Evolución y Gestión de la Configuración
 
 ## Miembros del equipo
-* [Alcón Granados, Álvaro]
+* [Alcón Granado, Álvaro]
 * [Muñiz Valverde, Isaac]
-* [Quindós De la Rosa, Pablo]
+* [Quindós De la Rivas, Pablo]
 * [Vicente Vázquez, Eugenio]
 * [Viera Vázquez, Jesús]
 
