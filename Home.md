@@ -58,3 +58,30 @@ Siendo:
 * [Tipo] el tipo de cambio realizado, ya sea “Adición”, “Eliminación” y “Actualización”.
 * [Fichero] el nombre del fichero que se ha modificado.
 * [Descripción] una breve descripción de las modificaciones realizadas.
+
+# Gestión de cambios
+En el plan para la gestión de cambios se encuentra el procedimiento que se ha seguido para solicitar y realizar cambios en los distintos módulos que se implementan en el proyecto.
+
+En caso de que alguno de los miembros que forman el equipo de desarrollo desee realizar algún cambio en alguno de los módulos del proyecto, el plan de gestión de cambios recoge una serie de pasos para la creación, gestión y la resolución de éste.
+1. Avisar al coordinador del equipo de desarrollo de que se desea realizar un cambio que implica la modificación de algún módulo del proyecto.
+2. Tras el paso anterior, se crea una ‘issue’ en el tablero de github. En dicha ‘issue’ se debe aportar un resumen claro del cambio a realizar, del problema que supone dicho cambio y de una posible solución.
+3. Una vez que se ha recibido la solicitud de cambio, se debe llevar a cabo una reunión a la que asistirá todo el equipo de desarrollo para estudiar la situación en la que se encuentra el cambio a realizar. Una vez finalizada la reunión el equipo rellenará la siguiente plantilla:
+
+| **Plantilla** | **Reunión de Cambio** |
+| ---- | ---- |
+| Fecha de la reunión | Fecha en la que se realiza |
+| Cambio | Identificador del cambio que se trata en la reunión |
+| Descripción del cambio | Breve descripción del cambio |
+| Tiempo estimado de resolución | Estimación del tiempo que conlleva la implementación de dicho cambio |
+| Asistentes | Listado de asistentes |
+| Propuesta de solución | Solución propuesta por el equipo |
+| Miembros propuestos para la resolución | Miembros del equipo que realizan el cambio |
+
+4. Siguiendo la política establecida, los encargados de realizar el cambio crearán las ramas correspondientes en el repositorio.
+5. Una vez realizado el cambio, se debe de rellenar la siguente plantilla cin la información necesaria.
+
+| **Plantilla** | **Resolución de Cambio** |
+| ---- | ---- |
+| Fecha de resolución | Fecha en la que se realiza el cambio |
+| Tiempo empleado | Tiempo que se ha tardado en realizar el cambio |
+| Solución implementada | Breve descripción de la solución dada |
