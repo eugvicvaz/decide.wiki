@@ -39,7 +39,7 @@ La estrategia de ramas que vamos a usar se basará en GitFlow, la cual indicará
    
 Para estas ramas la nomenclatura a seguir será la siguiente:
 
-[Tipo] / [Número]
+[Tipo]-[Número]
 
 Donde:
 
