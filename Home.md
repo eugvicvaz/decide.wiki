@@ -92,6 +92,14 @@ Dentro de este apartado vamos a hablar de las diferentes herramientas que hemos 
 
 **Github**
 
-En la plataforma de Github es donde se gestiona todo el código fuente del proyecto. 
+En la plataforma de Github es donde se gestiona todo el código fuente del proyecto, creado a través de un fork al repositorio de asignatura. 
 
 Hemos creado, además de la rama master, una rama develop para subir a esa rama los incrementos que se vayan haciendo y luego subirlos a la rama master. Además de que se ha usado para la creación y asignación de tareas. Todo esto se describe con más profundidad en el documento de gestión de código fuente.
+
+**Codacy**
+
+El control de la calidad del código generado, lo hacemos mediante Codacy, este se encuentra configurado, cuando se realizan commits o pulls request, tanto en la rama master, como en develop.
+
+Tras cada subida al repositorio, se produce un análisis profundo del código sobre las ramas anteriormente dichas. De este análisis, se deben observar una serie de factores para que se considere como válida y cumpla con los criterios de calidad establecidos.
+
+**Git
