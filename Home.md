@@ -102,4 +102,3 @@ El control de la calidad del código generado, lo hacemos mediante Codacy, este 
 
 Tras cada subida al repositorio, se produce un análisis profundo del código sobre las ramas anteriormente dichas. De este análisis, se deben observar una serie de factores para que se considere como válida y cumpla con los criterios de calidad establecidos.
 
-**Git
